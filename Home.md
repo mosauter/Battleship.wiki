@@ -9,3 +9,7 @@ The first ship has the length of 2 and the size of each following is increased b
 When both players placed their ships the game starts.
 Now the players shoots once alternately, until all ships of one player are destroyed.
 The player which first hits all ships, is the winner and the game will end.
+
+
+ 
+
