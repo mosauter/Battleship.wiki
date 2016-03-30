@@ -1,3 +1,6 @@
+#Web UI
+You can go for this [site](https://mfpbattleship.herokuapp.com) to play the game with someone else in the world.
+
 #Jar-File
 You can easily start the game by execute the Battleship.jar file
 
