@@ -14,6 +14,3 @@ You can easily start the game by execute the Battleship.jar file
 #### Netbeans ####
 
 * Clone the repository, start your netbeans and open the project from the local repository
-* run the programm to compile all sources, don't be afraid of the exception you will get
-* Now copy all jpeg-files from the folder src/de/htwg/aview/gui, to /target/classes/de/htwg/aview/gui
-* then rerun the game and it should work
