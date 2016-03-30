@@ -42,5 +42,5 @@ The view layer contains usually all the different UI's of our game. In our speci
     * currently deactivated to use a WUI
 
 * **WUI**
-    * To see the code for the WUI you can go for this Repository](https://github.com/mosauter/WT_Battleship)
+    * To see the code for the WUI you can go for this [Repository](https://github.com/mosauter/WT_Battleship)
     * if you just want to see how it looks like when it's running you can look [here](https://mfpbattleship.herokuapp.com/)
