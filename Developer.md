@@ -44,3 +44,17 @@ The view layer contains usually all the different UI's of our game. In our speci
 * **WUI**
     * To see the code for the WUI you can go for this [Repository](https://github.com/mosauter/WT_Battleship)
     * if you just want to see how it looks like when it's running you can look [here](https://mfpbattleship.herokuapp.com/)
+
+#### persistence ####
+* **CouchDB**
+    You need to insert the following views in your CouchDB server:
+    * Design document _design/IgameSave view name find_all_by_player
+        `function(doc) {
+           emit(doc.player1ID, doc);
+           emit(doc.player2ID, doc);
+         }`
+    * Design document _design/IgameSave view name find_game_by_players
+        `function(doc) {
+           emit([doc.player1ID, doc.player2ID], doc);
+           emit([doc.player2ID, doc.player1ID], doc);
+         }`
